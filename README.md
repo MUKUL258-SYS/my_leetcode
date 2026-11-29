@@ -1798,6 +1798,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4019-remove-k-balanced-substrings](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4019-remove-k-balanced-substrings) |
 | [4102-count-valid-substrings-i](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4102-count-valid-substrings-i) |
+| [4104-count-valid-substrings-ii](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4104-count-valid-substrings-ii) |
 ## Union Find
 |  |
 | ------- |
@@ -2072,6 +2073,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement) |
 | [4067-longest-subarray-with-restricted-pair-sums](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4067-longest-subarray-with-restricted-pair-sums) |
+| [4104-count-valid-substrings-ii](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4104-count-valid-substrings-ii) |
 ## Stack
 |  |
 | ------- |
@@ -3064,6 +3066,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4024-nearest-available-drone](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4024-nearest-available-drone) |
 | [4073-lexicographically-smallest-string-after-reverse](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4073-lexicographically-smallest-string-after-reverse) |
 | [4102-count-valid-substrings-i](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4102-count-valid-substrings-i) |
+| [4104-count-valid-substrings-ii](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4104-count-valid-substrings-ii) |
 ## Queue
 |  |
 | ------- |
