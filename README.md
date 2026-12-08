@@ -596,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3961-maximize-sum-of-device-ratings](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/3961-maximize-sum-of-device-ratings) |
 | [3965-finish-time-of-tasks-i](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/3965-finish-time-of-tasks-i) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4014-minimum-total-price-after-applying-discounts) |
 | [4015-weighted-sum-of-a-tree](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4015-weighted-sum-of-a-tree) |
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4016-maximum-area-of-two-non-overlapping-square-submatrices) |
@@ -973,6 +974,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 | [3927-minimize-array-sum-using-divisible-replacements](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/3927-minimize-array-sum-using-divisible-replacements) |
 | [3959-check-good-integer](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/3959-check-good-integer) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4084-maximize-sum-of-squares-of-digits) |
 ## Dynamic Programming
@@ -1851,6 +1853,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 | [3927-minimize-array-sum-using-divisible-replacements](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/3927-minimize-array-sum-using-divisible-replacements) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 ## Hash Table
 |  |
@@ -3068,6 +3071,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/3955-valid-binary-strings-with-cost-limit) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4024-nearest-available-drone](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4024-nearest-available-drone) |
 | [4073-lexicographically-smallest-string-after-reverse](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4073-lexicographically-smallest-string-after-reverse) |
 | [4102-count-valid-substrings-i](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4102-count-valid-substrings-i) |
