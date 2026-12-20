@@ -57,36 +57,34 @@ public:
         // prefixS and prefixT is used to incorporate the middle palindrome
         // since any solution will have structure X + middle + reverse of X
         
-        int ans = 0;
-        for(int i = n-1; i >= 0; i--) {
-            for(int j = i; j < n; j++) {
-                if(s[i] == s[j] && (j-i < 2 || dpS[i+1][j-1])){
-                    // if s[i+1...j-1] is palindromic and s[i] == s[j] then s[i...j] is also palindromic
-                    dpS[i][j] = true;
-                    prefixS[i] = max(prefixS[i], j - i + 1);
-                }
-            }
-            ans = max(ans, prefixS[i]);
-        }
-
-        for(int i = m-1; i >= 0; i--) {
-            for(int j = i; j < m; j++) {
-                if(t[i] == t[j] && (j-i < 2 || dpT[i+1][j-1])){
-                    dpT[i][j] = true;
-                    prefixT[i] = max(prefixT[i], j - i + 1);
-                }
-            }
-            ans = max(ans, prefixT[i]);
-        }
-
-        for(int i = 1; i <= n; i++) {
-            for(int j = 1; j <= m; j++) {
-                if(s[i-1] == t[j-1]) {
-                    dp[i][j] = dp[i-1][j-1] + 1;
-                }
-                ans = max(ans, 2*dp[i][j] + max(prefixS[i], prefixT[j]));
+      int ans=0;
+      for(int i=n-1;i>=0;i--){
+           for(int j=i;j<n;j++){
+            if(s[i]==s[j] && (j-i < 2  || dpS[i+1][j-1])){
+                dpS[i][j]=true;
+                prefixS[i]=max(prefixS[i],j-i+1);
+                
+                            }
+           }
+           ans=max(ans,prefixS[i]);
+      }
+      for(int i=m-1;i>=0;i--){
+        for(int j=i;j<m;j++){
+            if(t[i]==t[j] && (j-i < 2 || dpT[i+1][j-1])){
+                dpT[i][j]=true;
+                prefixT[i]=max(prefixT[i],j-i+1);
             }
         }
-        return ans;
+        ans=max(ans,prefixT[i]);
+      }
+      for(int i=1;i<=n;i++){
+        for(int j=1;j<=m;j++){
+            if(s[i-1]==t[j-1]){
+                dp[i][j]=1+dp[i-1][j-1];
+            }
+            ans=max(ans,2*dp[i][j]+max(prefixT[j],prefixS[i]));
+        }
+      }
+   return ans;
     }
 };
