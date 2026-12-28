@@ -984,6 +984,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4010-maximize-pair-strength-using-gcd](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -1581,6 +1582,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4014-minimum-total-price-after-applying-discounts) |
 | [4042-minimum-operations-to-transform-array](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4042-minimum-operations-to-transform-array) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 ## Linked List
 |  |
 | ------- |
@@ -1869,6 +1871,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3927-minimize-array-sum-using-divisible-replacements](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/3927-minimize-array-sum-using-divisible-replacements) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
+| [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/MUKUL258-SYS/my_leetcode/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 ## Hash Table
 |  |
 | ------- |
