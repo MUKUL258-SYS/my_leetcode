@@ -1,35 +1,54 @@
 class Solution {
 public:
-int dp[600][600];
+int n;
+string s1,s2;
+int dp[505][3][3];
 int x;
-vector<int>pos;
-int dfs(int l,int r){
-    int m=pos.size();
-    if(l>=m)return 0;
-    if(r<0)return 0;
-   if(l>r)return 0;
-   if(dp[l][r]!=1005)return dp[l][r];
-   int ans=1005;
-   ans=min(ans,pos[l+1]-pos[l]+dfs(l+2,r));
-   ans=min(ans,pos[r]-pos[r-1]+dfs(l,r-2));
-   ans=min(ans,x+dfs(l+1,r-1));
-    return dp[l][r]=ans;
+int dfs(int i,int carry,int flip){
+    if(i==n){
+        return 0;
+    }
+    if(dp[i][carry][flip]!=-1)return dp[i][carry][flip];
+    char curr=flip?(s1[i]=='1' ? '0':'1'):s1[i];
+    if(curr == s2[i]){
+        return dfs(i+1,carry,0);
+    }
+    int ans=1e9;
+    if(i+1<n){
+        if(s1[i+1]!=s2[i+1]){
+           
+            ans=min(ans,1+dfs(i+1,carry,1));
+            
+        }
+        else{
+              //s1[i]=s2[i];
+          
+            ans=min(ans,1+dfs(i+1,carry,1));
+        }
+    }
+     if(carry){
+        
+        ans=min(ans,x+dfs(i+1,0,0));
+       }
+       else{
+        
+        ans=min(ans,dfs(i+1,1,0));
+       }
+       return  dp[i][carry][flip]=ans;
+    
 }
     int minOperations(string s1, string s2, int x) {
-       // vector<int>pos;
-       this->x=x;
-        for(int i=0;i<s1.size();i++){
-            if(s1[i]!=s2[i]){
-                pos.push_back(i);
-            }
+         n=s1.size();
+        int cnt1=0,cnt2=0;
+        this->s1=s1;
+        this->s2=s2;
+        this->x=x;
+        for(int i=0;i<n;i++){
+             if(s1[i]=='1')cnt1++;
+             if(s2[i]=='1')cnt2++;
         }
-        int n=pos.size();
-        if(n%2)return -1;
-        for(int i=0;i<600;i++){
-            for(int j=0;j<600;j++){
-                dp[i][j]=1005;
-            }
-        }
-        return dfs(0,n-1);
+        if((cnt1%2) != (cnt2%2))return -1;
+  memset(dp,-1,sizeof(dp));
+        return dfs(0,0,0);
     }
 };
