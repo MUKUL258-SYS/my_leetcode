@@ -1,48 +1,38 @@
 class Solution {
 public:
-//2pointers dp/////
 unordered_set<int>st;
-string s;
-string t;
+int mini=INT_MIN;
+int n,m;
 int dp[3006][3006];
-int NEG=INT_MIN;
+string source,target;
 int dfs(int i,int j){
-    int n=s.size();
-    int m=t.size();
     if(i==n){
-        if(j==m){
-            return 0;
-        }
-        return NEG;
+        if(j==m)return 0;
+        return mini;
     }
-    //2 options
     if(dp[i][j]!=-1)return dp[i][j];
-    int ans=NEG;
-     int take = dfs(i + 1, j);
-        if (take != NEG) {
-            ans = max(ans, (int)st.count(i) + take);
-        }
-
-        // OPTION 2: match pattern character
-        if (j < m && s[i] == t[j]) {
-            int match = dfs(i + 1, j + 1);
-            if (match != NEG) {
-                ans = max(ans, match);
-            }
-        }
+    int ans=mini;
+    int op1=dfs(i+1,j);
+    if(op1!=mini){
+        ans=max(ans,(int)st.count(i)+op1);
+    }
+    if(j<m && source[i]==target[j]){
+        int op2=dfs(i+1,j+1);
+        if(op2!=mini)
+        ans=max(ans,op2);
+    }
     return dp[i][j]=ans;
-
 }
-    int maxRemovals(string source, string pattern, vector<int>& tt) {
-        s=source;
-        t=pattern;
-        if(s==t)return 0;
-        for(auto i:tt){
-            st.insert(i);
-        }
-            memset(dp, -1, sizeof(dp));
-        
-        return dfs(0,0);
+    int maxRemovals(string s, string p, vector<int>& t) {
+            for(auto i:t){
+                st.insert(i);
+            }
+            n=s.size();
+            m=p.size();
+            source=s;
+            target=p;
+            memset(dp,-1,sizeof(dp));
+            return dfs(0,0);
 
     }
 };
